@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Amigo Artista">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1b0b2f" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b" />
+      <stop offset="50%" stop-color="#3b82ff" />
+      <stop offset="100%" stop-color="#ff8a1f" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="url(#bg)" />
+  <path d="M12 44L24 20L32 36L40 24L52 44" fill="none" stroke="url(#stroke)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="24" cy="20" r="3" fill="#b03bff" />
+  <circle cx="40" cy="24" r="3" fill="#b03bff" />
+</svg>
